@@ -1,0 +1,2 @@
+1. https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2206208081/
+2. https://leetcode.com/problems/find-peak-element/submissions/2206446549/
