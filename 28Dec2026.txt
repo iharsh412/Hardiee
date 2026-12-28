@@ -1,0 +1,5 @@
+1. Sum of Array
+2. Reverse a string using recursion
+3. Palindrome string
+4. Fibonacci Series
+5. https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1
